@@ -29,17 +29,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=1&pause=999999&color=00FF41&width=435&lines=%3E+ls+-la+~%2Fcase-files" />
 
-<pre>
-╭─ ayan@soc-01 ~/case-files/firewall
-╰─➤ cat case.log
-
-   name        ::  FIREWALL Network Manager
-   type        ::  Desktop App + Web Panel
-   features    ::  ICMP flood detection · timed rules · RBAC
-   stack       ::  Python · Bash · Linux
-</pre>
-
-[![Open Case](https://img.shields.io/badge/▸_OPEN_CASE-0D1117?style=for-the-badge&logo=github&logoColor=00FF41)](https://github.com/ayan863/FIREWALL-Network-Manager-Project)
 
 <pre>
 ╭─ ayan@soc-01 ~/case-files/viva-la-pizza
